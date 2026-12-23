@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Completed projects</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slider.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="project-slider" aria-labelledby="projects-title">
+      <nav class="project-slider__links" aria-label="Projects"></nav>
+
+      <div class="project-slider__details" id="project-details">
+        <h1 id="projects-title">Completed<br>projects</h1>
+        <p>Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction market we have made happy more than 1000 families.</p>
+
+        <dl class="project-slider__facts">
+          <div><dt>City:</dt><dd data-field="city"></dd></div>
+          <div><dt>Apartment area:</dt><dd data-field="area"></dd></div>
+          <div><dt>Repair time:</dt><dd data-field="time"></dd></div>
+          <div><dt>Repair cost:</dt><dd data-field="cost"></dd></div>
+        </dl>
+      </div>
+
+      <img class="project-slider__image" id="project-photo" width="679" height="482" alt="">
+
+      <div class="project-slider__controls" role="group" aria-label="Slide controls">
+        <button class="project-slider__arrow" type="button" aria-label="Previous project">
+          <svg width="42" height="14" viewBox="0 0 42 14" fill="none" aria-hidden="true">
+            <path d="M41 7H1m0 0 6-6M1 7l6 6" stroke="currentColor" />
+          </svg>
+        </button>
+        <div class="project-slider__dots" role="group" aria-label="Choose a project"></div>
+        <button class="project-slider__arrow" type="button" aria-label="Next project">
+          <svg width="42" height="14" viewBox="0 0 42 14" fill="none" aria-hidden="true">
+            <path d="M1 7h40m0 0-6-6m6 6-6 6" stroke="currentColor" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="visually-hidden" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
